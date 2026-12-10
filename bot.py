@@ -24,7 +24,7 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = "8634942022:AAEBRFI8IAt4FSvXuxC9WutAmfaDUe5FMUo"
+BOT_TOKEN = "8634942022:AAHdlIuV6eW9ElmXvp15NxdQBOub_0gwMcQ"
 ADMIN_ID = 8858767458
 ADMIN_IDS = {ADMIN_ID}
 try:
